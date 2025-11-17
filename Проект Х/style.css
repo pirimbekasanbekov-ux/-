@@ -1,0 +1,264 @@
+body{
+   background-color: rgb(224, 240, 255);
+}
+
+
+
+.Container{
+    display: flex;
+    justify-content: center;
+    gap: 100px;
+}
+
+
+.btn1{
+    border-radius: 20px;
+    height: 30px;
+    width: 120px;
+    background-color: blue;
+    color: white;
+    border: none;
+}
+
+
+.btn2{
+    border-radius: 20px;
+    height: 30px;
+    width: 60px;
+    border: solid 2px (blue);
+}  
+
+
+.btn3{
+    border-radius: 20px;
+    height: 40px;
+    width: 250px;
+    background-color: blue;
+    color: white;
+    border: none;
+}
+
+
+.btn4{
+    border-radius: 20px;
+    height: 40px;
+    width: 200px;
+    background-color: blue;
+    color: white;
+    border: none;
+}
+
+
+
+.btn5{
+    border-radius: 20px;
+    height: 40px;
+    width: 140px;
+    background-color: blue;
+    color: white;
+    border: none;
+}
+
+
+
+.btn6{
+    border-radius: 20px;
+    height: 40px;
+    width: 140px;
+    background-color: blue;
+    color: white;
+    border: none;
+}
+
+
+.btn7{
+    border-radius: 20px;
+    height: 40px;
+    width: 200px;
+    background-color: blue;
+    color: white;
+    border: none;
+}
+
+
+
+
+a{
+    text-decoration: none;
+}
+
+
+
+.section1{
+    margin-left: 280px;
+    margin-top: 100px;
+}
+
+
+.aloo{
+    margin-left: 500px;
+    margin-top: -350px;
+}
+
+.section2{
+    background-color: white;
+    display: flex;
+    gap: 50px;
+    margin-left: 280px;
+}
+
+
+.dom{
+    margin-left: 800px;
+    margin-top: -500px;
+}
+
+
+.bolshe{
+border-radius: 20px;
+    height: 40px;
+    width: 200px;
+    background-color: blue;
+    color: white;
+    border: none;
+}
+
+
+.loli{
+    margin-left: 800px;
+    margin-top: -300px;
+}
+
+
+.loki{
+    border-radius: 20px;
+    height: 40px;
+    width: 200px;
+    background-color: blue;
+    color: white;
+    border: none;
+}
+
+
+.pishem{
+    margin-left: 700px;
+}
+
+
+.ukr{
+    margin-left: -600px;
+}
+
+.pngf{
+    margin-left: -600px;
+    
+}
+
+
+.pngd{
+    margin-left: 00px;
+}
+
+
+.pngl{
+    margin-left: 300px
+}
+
+
+.pngr{
+    margin-left: 600px;
+}    
+
+
+.section5{
+    margin-left: 600px;
+}
+
+
+.email{
+    margin-left: 600px;
+}
+
+input{
+    border-radius: 37px;
+    width: 280px;
+    height: 25px;
+    border: 8px;
+}
+
+
+.beku{
+    border-radius: 37px;
+    width: 150px;
+    height: 30px;
+    border: none;
+    background-color: blue;
+    color: white;
+}
+
+
+
+.shkola{
+    display: flex;
+    margin-top: 200px;
+    gap: 100px;
+    margin-left: 400px;
+}
+
+.contextmenu{
+    display: flex;
+    margin-top: 100px;
+   
+}
+.content1{
+    margin-left: 270px;
+}
+
+.Smart1{
+    margin-left: 400px;
+}
+
+.content2{
+    margin-top: 450px;
+    margin-left: -490px;
+}
+
+.text{
+    margin-left: 360px;
+    margin-top: -330px;
+    
+}
+
+
+
+footer{
+    background-color: black;
+    color: white;
+    height: 200px;
+    gap: 150px;
+
+}
+
+
+.footer1{
+   margin-left: 100px;
+}
+
+
+.footer2{
+    margin-left: 300px;
+    display: flex;
+    gap: 30px;
+    margin-top: -25px;
+}
+
+
+.thor{
+    margin-left: 1000px;
+}
+
+
+.footer3{
+    margin-left: 1500px;
+    margin-top: -120px;
+}
